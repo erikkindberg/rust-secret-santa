@@ -1,0 +1,25 @@
+# Rust
+target/
+Cargo.lock
+
+# Environment variables
+.env
+*.env
+
+# Participants file (contains emails)
+participants.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
